@@ -11,3 +11,41 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.nav1 {
+  background-color: rgb(125, 125, 125);
+  padding: 20px;
+  text-align: center;
+ 
+}
+.nav1 a{
+ color: white;
+ margin-left: 50px;
+ font-size: 22px;
+}
+.nav1 a:hover{
+  color: rgb(36, 157, 255);
+  font-size: 28px;
+  text-decoration: none;
+}
+.input1 {
+  margin: 20px 5px;
+  padding: 10px;
+}
+.nav2 {
+  background-color: rgb(17, 206, 0);
+  padding: 20px;
+  text-align: center;
+  border-radius: 30px;
+ 
+}
+.nav2 a{
+ color: white;
+ margin-left: 50px;
+ font-size: 22px;
+}
+.nav2 a:hover{
+  color: rgb(0, 4, 255);
+  font-size: 28px;
+  text-decoration: none;
+}

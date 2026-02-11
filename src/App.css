@@ -1,38 +1,57 @@
-.App {
-  text-align: center;
+body{
+  background-color: aquamarine;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.div1{
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  background-color: rgb(81, 81, 81);
+  border-radius: 20px;
+  position: center;
+  padding: 100px;
+
+}
+
+.div2{
+  padding: auto;
+  width: 200px;
+  margin-left: 20px;
+  border-radius: 20px;
+  font-size: 18px;
+
+  background-color: aliceblue;
+}
+.btn1{
+  margin-left: 20px;
+  width: 120px;
+  height: 40px;
+  border-radius: 18px;
+  border: none;
+  background-color: blue;
   color: white;
+  font-size: 18px;
 }
-
-.App-link {
-  color: #61dafb;
+.style1{
+   width: 300px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color: red;
+  color: white;
+  font-size: 22px;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.style2{
+    width: 300px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+  background-color: green;
+  color: white;
+  font-size: 22px;
+}
+.input1{
+   width: 300px;
+  height: 40px;
+  border-radius: 20px;
+  border: none;
+   text-align: center;
+  
 }
