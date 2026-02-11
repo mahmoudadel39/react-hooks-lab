@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/react-hooks-lab/static/css/main.b1c39133.css",
+    "main.js": "/react-hooks-lab/static/js/main.7fa74cdd.js",
+    "static/js/913.827227bd.chunk.js": "/react-hooks-lab/static/js/913.827227bd.chunk.js",
+    "static/js/453.cbca477a.chunk.js": "/react-hooks-lab/static/js/453.cbca477a.chunk.js",
+    "index.html": "/react-hooks-lab/index.html",
+    "main.b1c39133.css.map": "/react-hooks-lab/static/css/main.b1c39133.css.map",
+    "main.7fa74cdd.js.map": "/react-hooks-lab/static/js/main.7fa74cdd.js.map",
+    "913.827227bd.chunk.js.map": "/react-hooks-lab/static/js/913.827227bd.chunk.js.map",
+    "453.cbca477a.chunk.js.map": "/react-hooks-lab/static/js/453.cbca477a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1c39133.css",
+    "static/js/main.7fa74cdd.js"
+  ]
+}
